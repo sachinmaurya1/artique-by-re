@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><title>Track your order</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="img/icon.svg"><link rel="stylesheet" href="site.css"></head>
+<body class="trk"><header class="top"><a class="mark" href="shop.html" data-page="index">ARTIQUE<span>BY RE</span></a><nav><a class="keep" href="shop.html#design" data-page="index">Design a piece</a></nav></header>
+<main class="in" style="width:100%" id="main"><form class="find" id="find"><h1>Where is my order?</h1><p>Enter your order number and the last 4 digits of the phone number you gave us.</p>
+<label>Order number<input id="t-code" autocomplete="off" placeholder="AR-1001" required maxlength="12"></label><label>Last 4 digits of your phone<input id="t-last" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="off"></label>
+<p class="err" id="t-err" role="alert" hidden></p><button class="btn">Show my order</button><p class="fine" id="t-demo" hidden>Preview tip: try AR-1006 with 1006.</p></form><div id="ord"></div></main>
+<script type="module" src="js/track.js"></script></body></html>

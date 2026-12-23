@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>ARTIQUE BY RE</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sofas, tables and mattresses made to order. Choose the size, fabric and finish, see the price, and follow your piece as it is made.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3c0711">
+<link rel="icon" href="img/icon.svg"><link rel="preload" href="fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="hero dark">
+  <picture><source media="(max-width:600px)" srcset="img/hero-tall.webp"><img src="img/hero.webp" alt="A curved bone velvet sofa and green marble tables in a deep red room, lit by a window" fetchpriority="high"></picture>
+  <div class="top"><a class="mark" href="shop.html" data-page="index">ARTIQUE<span>BY RE</span></a>
+    <nav><a href="#design">Design yours</a><a href="#making">How it is made</a><a href="#ordering">Ordering</a><a class="keep" href="track.html" data-page="track">Track order</a></nav></div>
+  <div class="say"><h1>Sofas, tables and mattresses, made for your room</h1>
+    <p>Choose the size, the fabric and the finish. See the price as you go, then watch your piece come together.</p>
+    <div class="row"><a class="btn" href="#design">Design yours</a><a class="btn line wa" hidden>Ask on WhatsApp</a></div></div>
+</header>
+<main>
+<section class="rooms" id="rooms" aria-label="What we make"></section>
+<section class="make" id="design"><div class="in">
+  <div class="head"><h2>Design your piece</h2><p>Every change shows in the picture and the price. Need a size that is not here? Add it as a note.</p></div>
+  <div class="bench"><div class="left"><div class="stage" id="stage"><p>Loading the pieces…</p></div></div><div class="opts" id="opts"></div></div>
+</div></section>
+<section class="quote dark" id="quote"><div class="in" id="quotebox">
+  <div><h2>Your quote</h2><ul class="lines" id="lines"></ul></div>
+  <form id="qform" novalidate>
+    <label>Your name<input id="q-name" name="name" autocomplete="name" required maxlength="80"></label>
+    <label>WhatsApp number<input id="q-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20" placeholder="10 digits"></label>
+    <label>City and area<input id="q-city" name="city" autocomplete="address-level2" maxlength="60"></label>
+    <label>Needed by<input id="q-by" name="wantBy" type="date"></label>
+    <label class="w">Anything we should know<textarea id="q-msg" name="message" maxlength="800" placeholder="Custom size, floor and lift, a fabric you have seen elsewhere"></textarea></label>
+    <div class="hp" aria-hidden="true"><label>Website<input id="q-web" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="err w" id="q-err" role="alert" hidden></p>
+    <button class="btn w" id="q-send">Request this quote</button>
+    <p class="fine w">Nothing to pay now. We confirm the final price first, and use your number only for this order.</p>
+  </form></div></section>
+<section class="build dark" id="making"><div class="in"><h2>What is under the fabric</h2><div class="view" id="view"></div><ol id="steps"></ol></div></section>
+<section class="how" id="ordering"><div class="in">
+  <div><h2>From quote to your door</h2><dl>
+    <dt>You ask, we quote</dt><dd>We check your choices and send the final price and delivery date.</dd>
+    <dt>An advance starts the work</dt><dd><span id="adv">Part of the total</span> is paid first. We record it and show it on your order page.</dd>
+    <dt>You see each stage</dt><dd>We message you on WhatsApp as the work moves on, with a link to your order.</dd>
+    <dt>Balance, then delivery</dt><dd>You get the delivery date and the remaining amount before the piece leaves us.</dd></dl>
+    <a class="btn" href="track.html" data-page="track">Track an order</a></div>
+  <div class="chat" id="chat" aria-label="Example of WhatsApp updates"></div>
+</div></section>
+</main>
+<footer><div class="in"><div><p class="mark">ARTIQUE<span>BY RE</span></p><p style="margin-top:14px">Sofas, tables and mattresses, made to order.</p></div>
+  <nav aria-label="Footer"><a href="#design">Design yours</a><a href="track.html" data-page="track">Track an order</a><a href="studio.html" data-page="studio">Shop sign in</a></nav><address id="addr"></address>
+  <p class="fine">Pictures are digital visualisations. Wood grain, marble veins and fabric shades vary a little in real life.</p></div></footer>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="module" src="js/home.js"></script>
+</body></html>
